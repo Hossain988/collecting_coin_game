@@ -1,0 +1,53 @@
+/* Style for the canvas */
+canvas {
+    background-color: #f0f0f0;
+    display: block;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+
+/* Style for the Game Over screen */
+#gameOver {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    color: #333;
+    display: none;  /* Initially hidden */
+}
+
+/* Style for the Game Over heading */
+#gameOver h2 {
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Style for the New Game button */
+#newGameBtn {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Hover effect for the buttons */
+#newGameBtn:hover {
+    background-color: #45a049;
+}
+
+/* General body style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
